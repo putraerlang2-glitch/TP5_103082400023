@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "D:\\Tugas Kuliah\\Semester 4\\KPL\\Coding\\Week 5\\Jurnal Pendahuluan\\Jurnal Pendahuluan 5\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BB527DCB-618B-4FF5-A9A0-7D6666573FCE}|Jurnal Pendahuluan 5.csproj|d:\\tugas kuliah\\semester 4\\kpl\\coding\\week 5\\jurnal pendahuluan\\jurnal pendahuluan 5\\halogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BB527DCB-618B-4FF5-A9A0-7D6666573FCE}|Jurnal Pendahuluan 5.csproj|solutionrelative:halogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BB527DCB-618B-4FF5-A9A0-7D6666573FCE}|Jurnal Pendahuluan 5.csproj|d:\\tugas kuliah\\semester 4\\kpl\\coding\\week 5\\jurnal pendahuluan\\jurnal pendahuluan 5\\datageneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB527DCB-618B-4FF5-A9A0-7D6666573FCE}|Jurnal Pendahuluan 5.csproj|solutionrelative:datageneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BB527DCB-618B-4FF5-A9A0-7D6666573FCE}|Jurnal Pendahuluan 5.csproj|d:\\tugas kuliah\\semester 4\\kpl\\coding\\week 5\\jurnal pendahuluan\\jurnal pendahuluan 5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,12 +27,12 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "HaloGeneric.cs",
-              "DocumentMoniker": "D:\\Tugas Kuliah\\Semester 4\\KPL\\Coding\\Week 5\\Jurnal Pendahuluan\\Jurnal Pendahuluan 5\\HaloGeneric.cs",
-              "RelativeDocumentMoniker": "HaloGeneric.cs",
-              "ToolTip": "D:\\Tugas Kuliah\\Semester 4\\KPL\\Coding\\Week 5\\Jurnal Pendahuluan\\Jurnal Pendahuluan 5\\HaloGeneric.cs*",
-              "RelativeToolTip": "HaloGeneric.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Title": "DataGeneric.cs",
+              "DocumentMoniker": "D:\\Tugas Kuliah\\Semester 4\\KPL\\Coding\\Week 5\\Jurnal Pendahuluan\\Jurnal Pendahuluan 5\\DataGeneric.cs",
+              "RelativeDocumentMoniker": "DataGeneric.cs",
+              "ToolTip": "D:\\Tugas Kuliah\\Semester 4\\KPL\\Coding\\Week 5\\Jurnal Pendahuluan\\Jurnal Pendahuluan 5\\DataGeneric.cs",
+              "RelativeToolTip": "DataGeneric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-27T12:10:38.114Z",
               "EditorCaption": ""
@@ -45,7 +45,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "D:\\Tugas Kuliah\\Semester 4\\KPL\\Coding\\Week 5\\Jurnal Pendahuluan\\Jurnal Pendahuluan 5\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-27T12:10:30.013Z",
               "EditorCaption": ""
