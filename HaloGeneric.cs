@@ -6,7 +6,12 @@ using System.Threading.Tasks;
 
 namespace Jurnal_Pendahuluan_5
 {
-    internal class Class1
-    {
+        class HaloGeneric
+        {
+            public void SapaUser<T>(T user)
+            {
+                Console.WriteLine("Halo user " + user);
+            }
+        }
     }
-}
+
